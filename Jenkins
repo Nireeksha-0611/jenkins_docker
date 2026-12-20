@@ -41,6 +41,7 @@ stages {
 }
 
 post {
+
     success {
         emailext(
             subject: "SUCCESS: ${JOB_NAME} #${BUILD_NUMBER}",
@@ -57,4 +58,6 @@ post {
         )
     }
 }
+
+
 }
